@@ -101,8 +101,7 @@ md5 -r data/*                                                                   
 ## 2. Level A – Reproduce the paper results (≈ 5 minutes)
 
 **Requirements:** Linux or macOS, Python ≥ 3.10, `unzip`. **Input:** the first four files of the table
-above in `data/`. The blocklists are taken from `DataSources/Blocklists/Blocklists.zip`; nothing else
-has to be placed.
+above in `data/`. The blocklists are taken from the `Blocklists.zip` and placed into `DataSources/Blocklists/Blocklists.zip`
 
 ### Step A1 – Create a Python environment
 
@@ -122,7 +121,7 @@ pip install -r requirements.txt
 The script
 
 1. unpacks the frozen blocklists from `DataSources/Blocklists/Blocklists.zip` into `results/blocklists/`,
-2. `01_blocklists_traffic.py` – parses the 56 feeds (9,925,928 entries), classifies every contacted domain
+2. `01_blocklists_traffic.py` – parses the feeds, classifies every contacted domain
    (and its parent domains) as *advertising/tracking* or *security/content*, and aggregates the
    app-attributed traffic to (run, UID group) instances,
 3. `02_dynamic.py` – computes the runtime results (RQ2) and the stability/coverage results (RQ3),
