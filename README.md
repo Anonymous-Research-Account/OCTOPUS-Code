@@ -81,6 +81,7 @@ mkdir -p data      # download app_traffic.parquet, static_analysis.parquet, cove
                    # from https://zenodo.org/records/24012262 into this folder (repository root)
 cd DataAnalysis/paper_results
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+chmod +x ./run_all.sh
 ./run_all.sh ../../data
 ```
 
